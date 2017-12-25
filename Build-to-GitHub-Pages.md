@@ -1,4 +1,4 @@
-# Build Angular5-App to Githubpage
+# Build Angular5-App
 ## Allgemein
 [https://youtu.be/oa9cnWTpqP8?t=52m40s](https://youtu.be/oa9cnWTpqP8?t=52m40s)
 
