@@ -12,6 +12,8 @@ Grundsätzlich nach:
 Anpassen der Firestore-Einträge nach "AngularFireDatabase":
 [https://github.com/angular/angularfire2/blob/master/docs/rtdb/lists.md](https://github.com/angular/angularfire2/blob/master/docs/rtdb/lists.md)
 
+siehe auch hier: [https://www.youtube.com/watch?v=mqWXRX5fxGQ](https://www.youtube.com/watch?v=mqWXRX5fxGQ)
+
 
 
 
