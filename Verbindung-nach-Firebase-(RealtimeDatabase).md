@@ -3,7 +3,7 @@
 ## Installation
 `npm install angularfire2 firebase@4.8.0 --save`
 
-Mit Firebase 5.0.x werden Fehler zu nicht bestehenden namespace angezeigt.
+Mit Firebase 4.8.1 werden Fehler zu nicht bestehenden namespace angezeigt.
 
 ##  Firebase einrichten
 Grundsätzlich nach:
