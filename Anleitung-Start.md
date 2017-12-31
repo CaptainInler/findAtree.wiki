@@ -75,3 +75,14 @@ import {AngularFireDatabaseModule} from 'angularfire2/database';
 })
 export class AppModule {}
 ```
+
+`app.component.html`
+```
+<ul>
+  <li *ngFor="let item of items | async">
+    {{ item.geometry.coordinates[0][0] | json }},
+    {{ item.geometry.coordinates[0][1] | json }}
+  </li>
+</ul>
+
+```
